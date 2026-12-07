@@ -28,6 +28,15 @@ Page images:
 
 Engineering notes (fit checks, stability, and fasteners) are in [reference/legotable-reference.pdf](reference/legotable-reference.pdf). You do not need the reference to build the table.
 
+## How this was made with AI
+
+These plans were designed in an afternoon by talking with an AI assistant ([Grok Bot](https://grok.com)) connected to a CAD app. You can do the same with your favorite AI tool:
+
+1. Get **SolidCraft** from [getartcraft.com](https://getartcraft.com) and open it.
+2. In SolidCraft, go to **Settings** and turn on the MCP option **"Let AI agents connect"**.
+3. Connect your AI tool (Grok Bot here) to SolidCraft's MCP server, then describe what you want to build: a photo or link of a design you like, the tools you own, and your materials (here, cheap Home Depot pine and plywood).
+4. Push back like you would with a woodworker: ask about joinery, assembly order, fastening, and a simple stress check for racking and tipping. The AI models it, checks it, and writes up dimensioned plans like these.
+
 ## License
 
 These plans are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may copy, share, and remix them, including commercially, as long as you give appropriate credit.
