@@ -33,7 +33,7 @@ Engineering notes (fit checks, stability, and fasteners) are in [reference/legot
 These plans were designed in an afternoon by talking with an AI assistant ([Grok Bot](https://grok.com)) connected to a CAD app. You can do the same with your favorite AI tool:
 
 1. Get **SolidCraft** from [getartcraft.com](https://getartcraft.com) and open it.
-2. In SolidCraft, go to **Settings** and turn on the MCP option **"Let AI agents connect"**.
+2. In SolidCraft, open **Settings** and search **MCP**. Under the **Agents Through MCP** section, turn on **"Let AI agents connect"**.
 3. Connect your AI tool (Grok Bot here) to SolidCraft's MCP server, then describe what you want to build: a photo or link of a design you like, the tools you own, and your materials (here, cheap Home Depot pine and plywood).
 4. Push back like you would with a woodworker: ask about joinery, assembly order, fastening, and a simple stress check for racking and tipping. The AI models it, checks it, and writes up dimensioned plans like these.
 
